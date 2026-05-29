@@ -1,0 +1,36 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments and local Python installs
+.venv/
+venv/
+env/
+.python-*/
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Runtime/generated assistant files
+Data/Voice.html
+Data/speech.mp3
+Data/*.jpg
+Data/*.jpeg
+Data/*.png
+Frontend/Files/*
+!Frontend/Files/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
